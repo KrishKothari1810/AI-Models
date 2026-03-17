@@ -1,0 +1,13 @@
+Month,Week,Phase,Focus,Key Tasks,Deliverable
+Month 1,Week 1,Data Engineering & PyTorch,PyTorch & NLP Basics,"Learn PyTorch basics (tensors, datasets, dataloaders), understand text tokenization",Basic PyTorch Dataset script
+Month 1,Week 2,Data Engineering & PyTorch,The Data Pipeline,"Write PDF extraction script (PyMuPDF/pdfplumber), clean extracted unstructured text",Python script outputting clean text
+Month 1,Week 3,Data Engineering & PyTorch,Dataset Sourcing & Setup,"Find 100-200 open-source resumes, setup local labeling tool (Doccano/Label Studio)",Raw training data loaded into tool
+Month 1,Week 4,Data Engineering & PyTorch,Annotation & Formatting,"Manually label text entities (Skills, Tech, etc.), convert to Hugging Face dataset format",Labeled dataset ready for training
+Month 2,Week 5,Transformer Architecture,Understanding BERT,"Learn Attention mechanism under the hood, understand BERT for Named Entity Recognition",Conceptual understanding of architecture
+Month 2,Week 6,Transformer Architecture,Hugging Face Ecosystem,"Load pre-trained model (distilbert), process data through specialized tokenizer",Tokenized dataset aligned with labels
+Month 2,Week 7,Transformer Architecture,Fine-Tuning Setup,"Write PyTorch training loop or set up Hugging Face Trainer API, align label IDs",Training loop executing without errors
+Month 2,Week 8,Transformer Architecture,Training & Saving Model,"Train the model, monitor loss/overfitting, save model weights and tokenizer",First fine-tuned custom model saved
+Month 3,Week 9,Deployment & Iteration,Metrics & Evaluation,"Calculate Precision/Recall/F1-Score, perform error analysis on new resumes, retrain",Evaluation report & refined model
+Month 3,Week 10,Deployment & Iteration,Building the Backend,"Create FastAPI endpoints, accept PDF uploads, return JSON extracted entities",Working REST API tested locally
+Month 3,Week 11,Deployment & Iteration,Building the Frontend,"Build Angular application, add drag-and-drop file upload, add visual text highlighting",Working Web UI connected to backend
+Month 3,Week 12,Deployment & Iteration,Wrap-up & Docker,"Write Dockerfile to containerize app, write comprehensive GitHub README",Completed Production-Ready Application

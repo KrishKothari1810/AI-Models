@@ -1,0 +1,16 @@
+--- Page 1 ---
+John Doe
+Software Engineer
+johndoe@email.com | 555-1234
+SUMMARY:
+A highly skilled Machine Learning engineer passionate about AI models.
+SKILLS:
+· Python, SQL, C++
+· PyTorch, Transformers, Scikit-Learn
+· FastAPI, Docker
+EXPERIENCE:
+AI Developer | TechCorp Inc. | Jan 2021 - Present
+- Designed and implemented a custom BERT model for NLP tasks.
+- Improved inference speed by 40%.
+EDUCATION:
+B.S. in Computer Science | Stanford University | 2016-2020
